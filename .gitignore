@@ -1,0 +1,32 @@
+# Python & PyTorch caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments & IDEs
+.env
+.venv/
+env/
+venv/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Model checkpoints, logs, and generated 3DGS outputs
+*.ckpt
+*.pth
+*.ply
+wandb/
+lightning_logs/
+logs/
+outputs/
+results/
+renders/
+tmp/
